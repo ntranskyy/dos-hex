@@ -2,6 +2,8 @@
 
 Hex dumper for ms-DOS
 
+![screenshot](hex.png)
+
 ## build
 
 ```
