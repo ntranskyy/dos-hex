@@ -1,4 +1,4 @@
-# hex
+# dos-hex
 
 Hex dumper for ms-DOS
 
